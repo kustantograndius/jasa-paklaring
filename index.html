@@ -149,7 +149,7 @@
     <h1>Paklaring rapi, resmi, dan <em>siap pakai</em> — tanpa ribet.</h1>
     <p>Perusahaan lama sudah tutup? HR susah dihubungi? Dokumen hilang? Kami susun surat keterangan pengalaman kerjamu dari <strong>data kerja aslimu</strong>, dengan format resmi yang biasa dipakai untuk klaim JHT BPJS dan lamar kerja. Draft kamu cek dulu — <strong>bayar setelah cocok</strong>.</p>
     <div class="cta-row">
-      <a class="cta" href="https://wa.me/6285702768196?text=Halo%20Rekam%20Jejak%2C%20saya%20mau%20order%20jasa%20paklaring.">💬 Order via WhatsApp</a>
+      <a class="cta" href="mailto:kustantograndius@gmail.com?subject=Order%20jasa%20paklaring">✉️ Order via Email</a>
       <a class="cta ghost" href="#contoh">Lihat Contoh Surat ↓</a>
     </div>
     <div class="chips">
@@ -223,7 +223,7 @@
       </select>
       <label class="cek"><input type="checkbox" id="cekKilat"> Kilat — diprioritaskan, selesai 1–3 jam <span style="color:#B9C0C9">(+Rp20.000)</span></label>
       <div class="total"><span>Total bayar (setelah draft disetujui)</span><span class="angka" id="totalHarga">Rp85.000</span></div>
-      <a class="cta" id="btnOrder" href="https://wa.me/6285702768196" target="_blank" rel="noopener">Order Paket Ini via WhatsApp</a>
+      <a class="cta" id="btnOrder" href="mailto:kustantograndius@gmail.com" target="_blank" rel="noopener">Order Paket Ini via Email</a>
     </div>
   </section>
 
@@ -242,18 +242,18 @@
   <div class="final reveal">
     <h2>Deadline klaim nggak menunggu.<br>Mulai sekarang, selesai hari ini.</h2>
     <div class="cta-row" style="justify-content:center">
-      <a class="cta" href="https://wa.me/6285702768196?text=Halo%20Rekam%20Jejak%2C%20saya%20mau%20order%20jasa%20paklaring.">💬 Chat WhatsApp — Konsultasi Gratis</a>
+      <a class="cta" href="mailto:kustantograndius@gmail.com?subject=Konsultasi%20jasa%20paklaring">✉️ Email — Konsultasi Gratis</a>
     </div>
   </div>
 
-  <footer>Rekam Jejak — jasa pembuatan surat paklaring (surat keterangan pengalaman kerja)<br>Order &amp; tanya-tanya: WA 0857-0276-8196 · Buka setiap hari</footer>
+  <footer>Rekam Jejak — jasa pembuatan surat paklaring (surat keterangan pengalaman kerja)<br>Order &amp; tanya-tanya: kustantograndius@gmail.com · Buka setiap hari</footer>
 </div>
 
-<a class="wa-float" href="https://wa.me/6285702768196?text=Halo%20Rekam%20Jejak%2C%20saya%20mau%20tanya%20jasa%20paklaring.">💬 Order Paklaring — Chat WA</a>
+<a class="wa-float" href="mailto:kustantograndius@gmail.com?subject=Tanya%20jasa%20paklaring">✉️ Order Paklaring — Email</a>
 
 <script>
-  // ===== Konfigurasi order (endpoint WhatsApp) =====
-  var WA_NUMBER = '6285702768196';
+  // ===== Konfigurasi order (endpoint email; nomor WA lama dibobol 29 Nov 2026 — JANGAN dipakai lagi) =====
+  var ORDER_EMAIL = 'kustantograndius@gmail.com';
   var sel = document.getElementById('selPaket');
   var kilat = document.getElementById('cekKilat');
   var totalEl = document.getElementById('totalHarga');
@@ -266,7 +266,7 @@
     totalEl.textContent = rp(total);
     var nama = sel.options[sel.selectedIndex].getAttribute('data-nama');
     var pesan = 'Halo Rekam Jejak, saya mau order ' + nama + (kilat.checked ? ' + Kilat (1-3 jam)' : '') + '. Total ' + rp(total) + '. Mohon info data apa saja yang perlu saya kirim.';
-    btn.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(pesan);
+    btn.href = 'mailto:' + ORDER_EMAIL + '?subject=' + encodeURIComponent('Order ' + nama) + '&body=' + encodeURIComponent(pesan);
   }
   sel.addEventListener('change', hitung);
   kilat.addEventListener('change', hitung);
