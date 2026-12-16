@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShipCheck — Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8em; }
+  .meta { color: #555; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>ShipCheck — Privacy Policy</h1>
+<p class="meta">Effective 15 December 2026 · Published by Cindy Livia</p>
+
+<p>ShipCheck is an Atlassian Forge app that scores whether a Jira issue is
+ready to ship (0–100) with a verdict of READY, READY WITH RISKS, or NOT
+READY, citing the evidence behind every deduction. It runs as a Jira issue
+panel, a Rovo agent, and an MCP server. This policy explains what data the
+app accesses and how it is handled.</p>
+
+<h2>Data we access</h2>
+<p>When a user invokes ShipCheck (opens the issue panel, asks the Rovo agent,
+or calls one of its MCP tools), the app reads, through the Atlassian APIs
+and only with the permissions the installer granted, always acting as the
+requesting user so it can only ever show people what they may already
+see:</p>
+<ul>
+  <li>Jira issues, their links, statuses, and comments;</li>
+  <li>Jira user information needed to identify assignees, reporters, and
+  recent commenters;</li>
+  <li>Confluence pages found by search, used to surface governing decisions
+  and context documents; and</li>
+  <li>Teamwork Graph data about the people, teams, and goals connected to
+  an issue.</li>
+</ul>
+
+<h2>Data we store</h2>
+<p><strong>ShipCheck stores no personal data and no issue or page
+content.</strong> All processing happens in memory during a single request
+inside Atlassian's Forge runtime; results are returned to the caller and
+are not retained, logged, or transmitted anywhere else by the app. The app
+operates no external servers, keeps no database, and makes no calls to
+third-party services or language models — the readiness verdict is computed
+by deterministic rules over the data read in that request.</p>
+
+<h2>Data we write</h2>
+<p>The only write ShipCheck performs is posting its ship brief as a comment
+on the Jira issue, and only when the user explicitly asks it to record the
+ship decision. That comment becomes part of the issue's own history inside
+Atlassian, under the requesting user's identity.</p>
+
+<h2>Data sharing</h2>
+<p>No data accessed by ShipCheck is sold, shared with third parties, or
+used for advertising or profiling.</p>
+
+<h2>Platform data</h2>
+<p>Atlassian may process data according to Atlassian's own privacy policy
+for the Forge platform and the Atlassian products the app is installed on.
+That processing is outside our control.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: kustantograndius@gmail.com</p>
+</body>
+</html>
